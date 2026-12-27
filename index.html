@@ -1,20 +1,26 @@
-Waking the city…
-
-HomeLegendArmorPowerWorld
-Night
-Panther
-The legend
-When the city of Umbra goes dark, one guardian walks its towers. The mantle passes in silence, and whoever wears it answers to the people below.
-
-The armor
-Woven night-metal, lit from within. Choose a view.
-
-FrontBackSideHelm
-The power
-The suit stores every blow and gives it back.
-
-Release pulse
-The world
-Tiered towers, humming pylons and a sky full of violet sparks.
-
-+− Explore freely
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Night Panther: guardian of Umbra</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Outfit:wght@300;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+</head><body>
+<div id="loader"><p id="loadText">Waking the city…</p></div>
+<canvas id="scene"></canvas>
+<nav><a href="#home">Home</a><a href="#legend">Legend</a><a href="#armor">Armor</a><a href="#power">Power</a><a href="#world">World</a></nav>
+<main>
+<section id="home"><h1>Night<br>Panther</h1></section>
+<section id="legend"><div class="glass"><h2>The legend</h2><p>When the city of Umbra goes dark, one guardian walks its towers. The mantle passes in silence, and whoever wears it answers to the people below.</p></div></section>
+<section id="armor"><div class="glass"><h2>The armor</h2><p>Woven night-metal, lit from within. Choose a view.</p>
+<button data-view="0">Front</button><button data-view="3.1416">Back</button><button data-view="1.5708">Side</button><button data-view="0" data-close="1">Helm</button></div></section>
+<section id="power"><div class="glass"><h2>The power</h2><p>The suit stores every blow and gives it back.</p><button id="pulse">Release pulse</button></div></section>
+<section id="world"><div class="glass"><h2>The world</h2><p>Tiered towers, humming pylons and a sky full of violet sparks.</p></div></section>
+</main>
+<div id="dock">
+<span id="anims"></span>
+<button id="zin" aria-label="Zoom in">+</button><button id="zout" aria-label="Zoom out">−</button>
+<button id="explore">Explore freely</button>
+</div>
+<div id="missing" class="glass" hidden><p id="why"></p><label>Choose a .glb file<input type="file" id="file" accept=".glb"></label></div>
+<script>if(location.protocol==='file:')document.getElementById('loadText').textContent='Run a local server first (see README.md).'</script>
+<script type="module" src="js/main.js"></script>
+</body></html>
